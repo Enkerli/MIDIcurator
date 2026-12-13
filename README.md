@@ -1,5 +1,11 @@
 # MIDIcurator
 
+> **Status, December 2026: this repository is a predecessor.** MIDIcurator's work moved into
+> [music-suite](https://github.com/Enkerli/music-suite/tree/main/apps/MIDIcurator) (`apps/MIDIcurator`),
+> where it is still developed. The current build is at <https://enkerli.github.io/music-suite/apps/midicurator/>,
+> and the plugin is [midicurator-plugin](https://github.com/Enkerli/midicurator-plugin). The demo linked below
+> is the March 2026 version kept here.
+
 A web-based MIDI pattern analysis and transformation tool. Import MIDI clips, detect chords, visualize on a piano roll, play back with WebAudio, and generate density variants — all in the browser with no backend required.
 
 **[Live Demo](https://enkerli.github.io/MIDIcurator/)**
